@@ -1,0 +1,78 @@
+
+:root {
+  /* CareerFlow - Deep Black & Muted Orange */
+
+  /* Backgrounds */
+  --bg-primary: #080808;
+  --bg-sidebar: #0D0D0D;
+  --bg-card: #141414;
+  --bg-elevated: #1C1C1C;
+  --bg-secondary: var(--bg-sidebar);
+  /* Accent - Restrained Burnt Orange */
+  --accent-primary: #B96F43;
+  --accent-hover: #CC8052;
+  --accent-subtle: rgba(185, 111, 67, 0.12);
+  --accent: var(--accent-primary);
+  --accent-color: var(--accent-primary);
+
+  /* Text */
+  --text-primary: #F1F1F1;
+  --text-secondary: #B0B0B0;
+  --text-muted: #858585;
+  --text-on-accent: #100D0B;
+
+
+  /* Borders */
+  --border-color: #292929;
+  --border-strong: rgba(185, 111, 67, 0.32);
+
+  /* Card compatibility*/
+  --card-bg: var(--bg-card);
+
+  /* Status Colors */
+  --color-success: #83AD89;
+  --color-success-subtle: rgba(131, 173, 137, 0.14);
+
+  --color-warning: #C18A55;
+  --color-warning-subtle: rgba(193, 138, 85, 0.14);
+
+  --color-error: #D17C75;
+  --color-error-subtle: rgba(209, 124, 117, 0.14);
+
+  /* Typography */
+  --font-sans: 'Inter', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* Layout Dimensions */
+  --sidebar-width: 248px;
+  --topbar-height: 64px;
+  --content-max-width: 1360px;
+
+  /* Radii & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+
+  --shadow-subtle: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --shadow-elevated: 0 8px 24px rgba(0, 0, 0, 0.55);
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.2, 0, 0, 1);
+
+}
