@@ -9,8 +9,16 @@ from sqlalchemy.orm import Session, sessionmaker
 
 from app.core.config import settings
 logger = logging.getLogger(__name__)
+connect_args ={}
+if settings.app_env.lower() == "production":
+    connect_args = {
+        "ssl_ca" : "/etc/ssl/certs/ca-certificates.crt",
+        "ssl_verify_cert":True,
+        "ssl_verify_identity":True,
+    }
 engine = create_engine(
     settings.sqlalchemy_database_url,
+    connect_args=connect_args,
     pool_pre_ping=True,
     pool_recycle=3600,
     pool_size=5,

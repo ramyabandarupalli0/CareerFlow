@@ -49,7 +49,8 @@ class Settings(BaseSettings):
             host=self.db_host,
             port=self.db_port,
             database=self.db_name,
-            query={"charset": "utf8mb4"},
+            query={
+                "charset": "utf8mb4",},
         )
 
     @model_validator(mode="after")
