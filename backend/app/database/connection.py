@@ -12,9 +12,11 @@ logger = logging.getLogger(__name__)
 connect_args ={}
 if settings.app_env.lower() == "production":
     connect_args = {
-        "ssl_ca" : "/etc/ssl/certs/ca-certificates.crt",
-        "ssl_verify_cert":True,
-        "ssl_verify_identity":True,
+        "ssl" :{
+            "ca":"/etc/ssl/certs/ca-certificates.crt",
+            "check_hostname":True,
+            "verify_mode":True,
+        }
     }
 engine = create_engine(
     settings.sqlalchemy_database_url,
