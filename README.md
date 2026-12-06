@@ -144,6 +144,23 @@ CareerFlow/
 └── README.md
 ```
 
+## Screenshots
+
+### Dashboard
+![CareerFlow Dashboard](screenshots/dashboard.png)
+
+### Applications
+![Applications Management](screenshots/applications.png)
+
+### Application Pipeline
+![Application Pipeline](screenshots/pipeline.png)
+
+### Analytics
+![CareerFlow Analytics](screenshots/analytics.png)
+
+### Profile
+![Interview Management](screenshots/profile.png)
+
 ---
 
 ## Getting Started
