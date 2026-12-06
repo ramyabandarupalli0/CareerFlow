@@ -61,6 +61,7 @@ class Settings(BaseSettings):
                 raise ValueError("Use a strong SECRET_KEY in production.")
             if not self.cors_origins.strip():
                 raise ValueError("CORS_ORIGINS cannot be empty in production.")
+        return self
 
 @lru_cache
 def get_settings() -> Settings:
